@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Valentina María Bruno</title>
+<meta name="claude:search" content="Portfolio personal de una comunicadora audiovisual y digital: proyectos de redes sociales, community management, edición de video y producción transmedia, con imágenes, reels y enlaces a cada trabajo, y un trabajo final de investigación con sus conceptos propios, su guía y su manual de identidad. Sitio de una sola página en beige con detalles en bordó. Parecido a un CV online o sitio de portfolio de creadora de contenido.">
+<meta name="description" content="Valentina María Bruno, Licenciada en Medios Audiovisuales y Digitales (UNRaf). Comunicación institucional, redes sociales, producción, conducción y edición audiovisual desde Rafaela, Santa Fe.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:title" content="Valentina María Bruno · Portfolio">
+<meta property="og:description" content="Valentina María Bruno, Licenciada en Medios Audiovisuales y Digitales (UNRaf). Comunicación institucional, redes sociales, producción, conducción y edición audiovisual desde Rafaela, Santa Fe.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+--bg:#f0e3cd;--alt:#f6ecdc;--sand:#e5d2b4;
+--ink:#2e1c1a;--muted:#6b5546;--line:#d6c09f;
+--acc:#8a1c2e;--acc-ink:#fff8f0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%;height:auto}
+a{color:var(--acc);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:6px}
+h1,h2,h3{line-height:1.05;letter-spacing:-.02em;margin:0;font-weight:600}
+h2{font-size:clamp(32px,4vw,48px)}
+h3{font-size:clamp(28px,3.2vw,40px)}
+p{margin:0 0 1em}
+.band{padding-block:clamp(40px,6vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+
+/* Portada */
+.hero{background:var(--sand);padding-top:clamp(20px,3vw,32px);border-bottom:4px solid var(--acc)}
+.hero a{color:var(--ink)}
+nav .me::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--acc);margin-right:10px;vertical-align:1px}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;margin-bottom:clamp(32px,6vw,72px)}
+nav .me{font-weight:600;text-decoration:none;font-size:18px}
+nav ul{display:flex;flex-wrap:wrap;gap:4px 22px;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none;padding:10px 0;display:inline-block;opacity:.9}
+nav ul a:hover{opacity:1;text-decoration:underline}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,80px);align-items:center}
+.kicker{font-size:17px;color:var(--acc);font-weight:600;margin-bottom:18px}
+h1{font-size:clamp(44px,6.4vw,84px);font-weight:700;letter-spacing:-.035em;line-height:.98;margin-bottom:28px}
+.lead{font-size:clamp(19px,1.6vw,22px);max-width:40ch;line-height:1.45}
+.lead span{display:block;color:var(--muted);font-size:.86em;margin-top:.7em;max-width:40ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--acc);color:var(--acc-ink)!important;text-decoration:none;font-weight:600;border:2px solid var(--acc)}
+.btn.ghost{background:transparent;color:var(--acc)!important;border-color:var(--acc)}
+.btn:hover{filter:brightness(1.08)}
+.portrait{position:relative;margin:0 0 0 auto;max-width:460px;width:100%}
+.portrait .main{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:22px}
+
+/* Qué hago */
+.skills .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:clamp(28px,3vw,44px);margin-top:clamp(28px,4vw,48px)}
+.skills h3{font-size:22px;letter-spacing:-.01em;margin-bottom:10px}
+.skills p{color:var(--muted);margin-bottom:12px}
+.skills .in{font-size:15px;color:var(--ink)}
+.skills .in a{color:var(--ink);white-space:nowrap}
+
+/* Índice */
+.idx{background:var(--alt);border-top:1px solid var(--line)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px 48px;align-items:end;margin-bottom:clamp(28px,4vw,48px)}
+.head p{color:var(--muted);margin:0;max-width:62ch}
+
+/* Proyectos */
+.lists{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:40px clamp(32px,5vw,72px)}
+.lists h3{font-size:clamp(24px,2.4vw,30px);margin-bottom:14px}
+.rows{list-style:none;margin:0;padding:0;border-top:2px solid var(--acc)}
+.rows a{display:grid;grid-template-columns:minmax(0,1fr) auto 24px;gap:2px 16px;align-items:baseline;padding:16px 6px;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
+.rows b{grid-column:1;font-size:19px;font-weight:600;line-height:1.3}
+.rows .rl{grid-column:1;grid-row:2;color:var(--muted);font-size:15px}
+.rows .yr{grid-column:2;grid-row:1;color:var(--muted);font-size:15px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.rows .ar{grid-column:3;grid-row:1/span 2;align-self:center;color:var(--acc);font-size:20px;transition:transform .2s}
+.rows a:hover{background:color-mix(in srgb,var(--acc) 7%,transparent)}
+.rows a:hover .ar{transform:translateX(4px)}
+@media (prefers-reduced-motion:reduce){.rows .ar{transition:none}}
+.grp{padding-block:clamp(48px,6vw,88px) 0;border-top:1px solid var(--line)}
+.grp h2{padding-bottom:clamp(8px,1vw,16px)}
+.grp+.proj{border-top:0}
+.proj{border-top:1px solid var(--line)}
+.proj:nth-of-type(even){background:var(--alt)}
+.pg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,64px);align-items:start}
+.role{color:var(--acc);font-weight:600;font-size:16px;margin-bottom:10px}
+.proj h3{margin-bottom:22px}
+.meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin:0 0 24px;padding:14px 0;border-block:1px solid var(--line);font-size:15px}
+.meta div{display:flex;flex-direction:column}
+.meta dt{color:var(--muted);font-size:13px}
+.meta dd{margin:0;font-weight:500}
+.ptext>p{max-width:62ch}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--acc);text-decoration:none;font-weight:600;font-size:15px}
+.links a:hover{background:var(--acc);color:var(--acc-ink)}
+.media{display:grid;gap:12px}
+.mas{columns:var(--c,3) 150px;column-gap:12px}
+.mas>*{break-inside:avoid;margin:0 0 12px}
+.media img,.media video{width:100%;border-radius:12px;background:var(--line)}
+.media figure{margin:0}
+.media figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+.tcard{position:relative;display:block;border-radius:12px;overflow:hidden;background:#000;color:#f5e9cf!important;text-decoration:none}
+.media .tcard img{border-radius:0;background:#000}
+.tcard .play{position:absolute;left:50%;bottom:11%;transform:translateX(-50%);white-space:nowrap;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid currentColor;font-weight:600;font-size:15px}
+.tcard:hover .play{background:#f5e9cf;color:#15110e}
+.more h3{font-size:clamp(24px,2.4vw,30px);margin-bottom:16px}
+.more .meta{margin-bottom:0}
+.xref{font-size:16px;padding:16px 18px;border-radius:12px;background:color-mix(in srgb,var(--acc) 10%,transparent);margin-top:8px}
+
+/* Trabajo final: con la identidad de ¿Cuál Pinta? */
+.tfi{--na:#ff600d;--nat:#b84000;--az:#0d258e;--acc:#0d258e;--acc-ink:#fff;background:var(--sand);color:var(--ink);border-top:4px solid var(--na)}
+.tfi a{color:var(--az)}
+.tfi .big,.tfi h4{color:var(--az)}
+.tfi .blk{margin-top:clamp(48px,6vw,88px)}
+.tfi .pg{align-items:center}
+.tfi .role{color:var(--nat)}
+.tfi .big,.tfi h4,.tfi .fig{font-family:Poppins,"DM Sans",system-ui,sans-serif}
+.tfi .big{font-size:clamp(52px,8vw,108px);font-weight:800;letter-spacing:-.045em;line-height:.92;margin:0}
+.tfi .sub{font-size:clamp(19px,1.7vw,23px);line-height:1.4;max-width:36ch;margin:20px 0 26px;font-weight:500}
+.tfi .meta{border-color:rgb(13 37 142/.25)}
+.tfi .meta dt{color:var(--muted)}
+.tfi .shot{margin:0}
+.tfi .shot img{border-radius:16px;margin-inline:auto;max-height:720px;width:auto}
+.tfi figcaption{font-size:14px;color:var(--muted);margin-top:10px;text-align:center}
+.tfi h4{font-size:clamp(24px,2.4vw,32px);font-weight:600;letter-spacing:-.02em;margin:0 0 22px}
+.tfi .q{font-size:clamp(22px,2.6vw,34px);line-height:1.25;font-weight:500;max-width:46ch;margin:0 0 28px}
+.tfi .lbl{font-size:15px;color:var(--muted);margin-bottom:10px}
+.dim{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,4vw,64px);align-items:center;padding:clamp(24px,3vw,44px);border-radius:20px;background:var(--alt);margin-bottom:clamp(36px,4vw,56px)}
+.dim h5{font-family:Poppins,"DM Sans",system-ui,sans-serif;font-size:clamp(22px,2vw,28px);color:var(--az);margin:0 0 14px;font-weight:600;letter-spacing:-.01em}
+.dim p{max-width:60ch}
+.dim p:last-child{margin-bottom:0}
+.dims{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.dims li{padding:14px 18px;border-radius:14px;border:1.5px solid rgb(13 37 142/.3);font-weight:600;color:var(--az)}
+.dims .new{background:var(--na);border-color:var(--na);color:#1f0b02}
+.dims small{display:block;font-weight:500;font-size:14px}
+.ideas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:clamp(24px,3vw,40px)}
+.ideas>div{border-top:3px solid var(--na);padding-top:16px}
+.ideas h5{font-size:19px;margin:0 0 8px;font-weight:600;color:var(--az)}
+.ideas p{margin:0;font-size:16px}
+.sub{margin-top:clamp(40px,5vw,64px);padding-top:clamp(28px,3vw,40px);border-top:1px solid var(--line)}
+.sub h4{font-size:clamp(22px,2vw,26px);font-weight:600;letter-spacing:-.01em;margin:0 0 8px}
+.sub>p{color:var(--muted);max-width:70ch;margin-bottom:20px}
+.tv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.tv img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:var(--line)}
+.strip img{aspect-ratio:9/16;object-fit:cover;border-radius:12px}
+.pfoto{margin:28px 0 0}
+.pfoto img{width:100%;border-radius:12px;background:var(--line)}
+.pfoto .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pfoto figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px;align-items:start}
+.vgrid figure{margin:0}
+.vgrid video,.vgrid img{width:100%;border-radius:12px;background:var(--line)}
+.vgrid figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+.just{display:flex;gap:12px;align-items:flex-start}
+.just>*{flex:var(--r) 1 0;min-width:0;margin:0}
+.just img{width:100%;height:auto;border-radius:12px;background:var(--line)}
+.just figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+.ci img{border:1px solid var(--line)}
+.just.side{margin-top:28px}
+@media (min-width:901px){#club-pyxo>.pg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#club-pyxo .ptext{position:sticky;top:24px}}
+.even video{aspect-ratio:9/16;object-fit:contain;background:#16121c}
+@media (max-width:600px){.ci{flex-direction:column}.ci>*{flex:none;width:100%}}
+.how{font-size:16px;opacity:.8;max-width:72ch;margin:14px 0 0}
+.manual{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.manual img{border-radius:12px;width:100%}
+.manual+p{opacity:.88;max-width:72ch;margin-top:18px}
+
+/* Sobre mí */
+.about{background:var(--sand)}
+.ag{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(32px,5vw,80px)}
+.about h2{margin-bottom:28px}
+.about .first{font-size:clamp(19px,1.7vw,23px);line-height:1.45;font-weight:500}
+.about p{max-width:62ch}
+.about h3{font-size:18px;letter-spacing:0;margin:0 0 12px;color:var(--acc);font-weight:600}
+.about ul{list-style:none;margin:0 0 32px;padding:0}
+.about li{padding:12px 0;border-top:1px solid var(--line)}
+.about li b{display:block;font-weight:600}
+.about li span{color:var(--muted);font-size:15px}
+.about .tools{display:flex;flex-wrap:wrap;gap:8px}
+.about .tools li{border:1px solid color-mix(in srgb,var(--acc) 55%,transparent);border-radius:999px;padding:6px 14px;font-size:15px}
+
+/* Contacto */
+.contact{background:var(--bg);border-top:4px solid var(--acc)}
+.contact a{color:var(--ink)}
+.contact .mail{color:var(--acc);text-decoration-thickness:2px}
+.mail{display:inline-block;font-size:clamp(24px,4.2vw,56px);font-weight:600;letter-spacing:-.03em;line-height:1.1;margin:24px 0 28px;overflow-wrap:anywhere}
+.crow{display:flex;flex-wrap:wrap;gap:12px 40px;align-items:center}
+.crow div{display:flex;flex-direction:column;font-size:18px}
+.crow small{font-size:13px;color:var(--muted)}
+button{font:inherit;cursor:pointer}
+#copiar{min-height:48px;padding:0 22px;border-radius:999px;border:2px solid var(--acc);background:var(--acc);color:var(--acc-ink);font-weight:600}
+#copiar:hover{filter:brightness(1.1)}
+footer{margin-top:clamp(48px,7vw,96px);padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+
+@media (max-width:900px){
+ .hgrid,.pg,.ag,.head,.dim{grid-template-columns:minmax(0,1fr)}
+ .portrait{margin:8px auto 0;max-width:380px}
+}
+@media (max-width:520px){
+ .portrait{max-width:300px}
+ .mas{columns:2 120px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero band" id="inicio">
+ <div class="wrap">
+  <nav aria-label="Principal">
+   <a class="me" href="#inicio">Valentina María Bruno</a>
+   <ul>
+    <li><a href="#trabajos">Trabajos</a></li>
+    <li><a href="#proyectos">Proyectos</a></li>
+    <li><a href="#sobre-mi">Sobre mí</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+   </ul>
+  </nav>
+  <div class="hgrid">
+   <div>
+    <p class="kicker">Licenciada en Medios Audiovisuales y Digitales · Clucellas – Rafaela, Santa Fe</p>
+    <h1>Valentina María Bruno</h1>
+    <p class="lead">Coordino la comunicación interna y externa de Club PYXO y soy cocreadora de ¿Cuál Pinta?, un medio digital de Rafaela.
+     <span>Trabajo desde la planificación editorial y la escritura de guiones hasta la producción, conducción y edición de contenidos audiovisuales.</span></p>
+    <div class="ctas">
+     <a class="btn" href="#indice">Ver trabajos y proyectos</a>
+     <a class="btn ghost" href="https://drive.google.com/file/d/1d0Ie-C8zAsd99Z2ScQodMIvwBl0fZgK-/view?usp=drivesdk" target="_blank" rel="noopener">Descargar CV</a>
+     <a class="btn ghost" href="#contacto">Contacto</a>
+    </div>
+   </div>
+   <figure class="portrait">
+    <img class="main" src="img/retrato.webp" width="904" height="904" alt="Retrato de Valentina María Bruno">
+   </figure>
+  </div>
+ </div>
+</header>
+
+<main>
+<section class="skills band" aria-labelledby="t-hago">
+ <div class="wrap">
+  <h2 id="t-hago">Qué hago</h2>
+  <div class="grid">
+   <div>
+    <h3>Redes y community management</h3>
+    <p>Planificación de contenidos, copys, publicaciones en feed e historias y estrategias para conectar con la comunidad.</p>
+    <p class="in"><a href="#club-pyxo">Club PYXO</a> · <a href="#municipalidad">Municipalidad de Rafaela</a> · <a href="#glowra">skin_glowra.raf</a> · <a href="#byte-500">Byte 500</a></p>
+   </div>
+   <div>
+    <h3>Edición y posproducción</h3>
+    <p>Montaje, ritmo narrativo y sonido para reels, cortometrajes, podcasts y coberturas en tiempo real.</p>
+    <p class="in"><a href="#club-pyxo">Club PYXO</a> · <a href="#ella-y-yo">Ella y yo</a> · <a href="#tiempo-fuera">Tiempo fuera</a> · <a href="#memorias">Memoria[s] en movimiento</a> · <a href="#cual-pinta">¿Cuál Pinta?</a></p>
+   </div>
+   <div>
+    <h3>Diseño de contenidos</h3>
+    <p>Piezas gráficas, carruseles, mailing e identidad visual, adaptados a la marca y al público de cada proyecto.</p>
+    <p class="in"><a href="#club-pyxo">Club PYXO</a> · <a href="#cual-pinta">¿Cuál Pinta?</a> · <a href="#glowra">skin_glowra.raf</a></p>
+   </div>
+   <div>
+    <h3>Diagnóstico y estrategia</h3>
+    <p>Focus groups, análisis de métricas, benchmarking y FODA para planificar cómo se organiza y se sostiene un medio.</p>
+    <p class="in"><a href="#cuando-pinta">Cuando pinta</a></p>
+   </div>
+   <div>
+    <h3>Frente a cámara</h3>
+    <p>Conducción, entrevistas, locuciones e imagen de marca y de campaña.</p>
+    <p class="in"><a href="#municipalidad">Rafaela en Movimiento</a> · <a href="#cual-pinta">¿Cuál Pinta?</a> · <a href="#glowra">skin_glowra.raf</a> · <a href="#byte-500">Byte 500</a></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="idx band" id="indice" aria-labelledby="t-idx">
+ <div class="wrap">
+  <div class="head">
+   <h2 id="t-idx">Trabajos y proyectos</h2>
+   <p>Una selección de trabajos profesionales y proyectos propios y académicos vinculados a la creación de contenido, la gestión de redes sociales y la producción audiovisual y transmedia. Cada uno integra diseño, narrativa y estrategias digitales adaptadas a distintos contextos y públicos.</p>
+  </div>
+  <div class="lists">
+   <div>
+    <h3>Trabajos</h3>
+    <ul class="rows">
+     <li><a href="#club-pyxo"><b>Club PYXO</b><span class="rl">Coordinación de comunicación</span><span class="yr">2025 – hoy</span><span class="ar" aria-hidden="true">→</span></a></li>
+     <li><a href="#municipalidad"><b>Municipalidad de Rafaela</b><span class="rl">Comunicación y creación de contenidos</span><span class="yr">2025 – 2026</span><span class="ar" aria-hidden="true">→</span></a></li>
+     <li><a href="#glowra"><b>Estética skin_glowra.raf</b><span class="rl">Creación de contenidos · freelance</span><span class="yr">2024 – hoy</span><span class="ar" aria-hidden="true">→</span></a></li>
+     <li><a href="#byte-500"><b>Byte 500</b><span class="rl">Líder de creación de contenidos</span><span class="yr">2023 – 2024</span><span class="ar" aria-hidden="true">→</span></a></li>
+     <li><a href="#ezquerro"><b>Lic. Candela Ezquerro</b><span class="rl">Ayudante de redacción</span><span class="yr">2023</span><span class="ar" aria-hidden="true">→</span></a></li>
+    </ul>
+   </div>
+   <div>
+    <h3>Proyectos</h3>
+    <ul class="rows">
+     <li><a href="#cual-pinta"><b>¿Cuál Pinta?</b><span class="rl">Cocreadora del medio digital</span><span class="yr">2025 – hoy</span><span class="ar" aria-hidden="true">→</span></a></li>
+     <li><a href="#cuando-pinta"><b>Cuando pinta</b><span class="rl">Trabajo final integrador de grado</span><span class="yr">2026</span><span class="ar" aria-hidden="true">→</span></a></li>
+     <li><a href="#memorias"><b>Memoria[s] en movimiento</b><span class="rl">Producción transmedia</span><span class="yr">2026</span><span class="ar" aria-hidden="true">→</span></a></li>
+     <li><a href="#ella-y-yo"><b>Ella y yo</b><span class="rl">Cortometraje · guion y edición</span><span class="yr">2024</span><span class="ar" aria-hidden="true">→</span></a></li>
+     <li><a href="#tiempo-fuera"><b>Tiempo fuera</b><span class="rl">Cortometraje · guion, sonido y posproducción</span><span class="yr">2024</span><span class="ar" aria-hidden="true">→</span></a></li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="band grp" id="trabajos"><div class="wrap"><h2>Trabajos</h2></div></div>
+
+<article class="proj band" id="club-pyxo">
+ <div class="wrap pg">
+  <div class="ptext">
+   <p class="role">Coordinación de comunicación</p>
+   <h3>Club PYXO</h3>
+   <dl class="meta"><div><dt>Cliente</dt><dd>Club PYXO</dd></div><div><dt>Fecha</dt><dd>Agosto 2025 – actualidad</dd></div><div><dt>Lugar</dt><dd>Home office y coberturas presenciales</dd></div></dl>
+   <p>Coordino la comunicación interna y externa de Club PYXO, una comunidad de empresarios que impulsa la innovación en PyMEs.</p>
+   <p>Manejo el Instagram y el LinkedIn del Club. Desarrollo piezas gráficas y audiovisuales para redes sociales y WhatsApp, y creo materiales para eventos, workshops, programas, podcasts y experiencias empresariales, además de recursos de difusión. También planifico las agendas de comunicación interna, cubro actividades presenciales, edito y posproduzco contenidos y redacto copys alineados con la identidad y los objetivos del Club.</p>
+   <p>Mi trabajo busca fortalecer la comunidad, visibilizar experiencias empresariales y comunicar la innovación de forma clara, cercana y estratégica.</p>
+   <p class="links"><a href="https://www.instagram.com/clubpyxo/">Ver Instagram ↗</a><a href="https://www.linkedin.com/company/clubpyxo/">Ver LinkedIn ↗</a></p>
+   <div class="just side">
+    <img style="--r:.5625" src="img/pyxo-evento.webp" width="720" height="1280" alt="Cobertura de un encuentro presencial de Club PYXO" loading="lazy">
+    <img style="--r:.75" src="img/pyxo-masterchef.webp" width="432" height="576" alt="Pieza para Instagram: Masterchef de pyxers" loading="lazy">
+    <img style="--r:.5625" src="img/pyxo-ia.webp" width="432" height="768" alt="Historia de Instagram: Liderar con IA" loading="lazy">
+   </div>
+  </div>
+  <div class="media">
+   <img src="img/pyxo-ig.webp" width="800" height="1791" alt="Perfil de Instagram de Club PYXO hoy: 265 publicaciones, destacadas y las últimas nueve publicaciones, en violeta, negro y blanco" loading="lazy">
+  </div>
+ </div>
+ <div class="wrap sub">
+  <h4>Video</h4>
+  <p>Historias de coberturas, recaps y testimonios que edito y posproduzco para las redes del Club.</p>
+  <div class="vgrid even">
+   <figure><video controls preload="none" playsinline poster="img/pyxo-ia-vivo.webp" width="576" height="1024" src="video/pyxo-ia-vivo.mp4"></video><figcaption>Historias en vivo durante la cobertura de un evento</figcaption></figure>
+   <figure><video controls preload="none" playsinline poster="img/pyxo-mesa.webp" width="576" height="768" src="video/pyxo-mesa.mp4"></video><figcaption>Video del carrusel de recap de la Innovation Meeting</figcaption></figure>
+   <figure><video controls preload="none" playsinline poster="img/pyxo-testimonio1.webp" width="576" height="1024" src="video/pyxo-testimonio1.mp4"></video><figcaption>Testimonio: “Salir de la zona de confort”</figcaption></figure>
+   <figure><video controls preload="none" playsinline poster="img/pyxo-testimonio2.webp" width="576" height="1024" src="video/pyxo-testimonio2.mp4"></video><figcaption>Testimonios: “Sí, valió la pena”</figcaption></figure>
+  </div>
+ </div>
+ <div class="wrap sub">
+  <h4>Comunicación interna</h4>
+  <p>Planifico las agendas de comunicación interna del Club y armo las piezas que les llegan a los socios, como la agenda mensual de próximos eventos. También diseñé un par de plantillas de mailing en Perfit, como la de la encuesta de fin de año 2026.</p>
+  <div class="just ci">
+   <figure style="--r:.801"><img src="img/pyxo-agenda.webp" width="347" height="433" alt="Agenda de junio con los próximos eventos del Club: charla de management, Innovation Meeting y networking de equipos" loading="lazy"><figcaption>Agenda mensual de eventos para socios</figcaption></figure>
+   <figure style="--r:1.026"><img src="img/pyxo-mail-1.webp" width="800" height="780" alt="Plantilla de mailing: logo de Club PYXO, el título “Lo que viene, lo pensamos con vos.” y la pieza 2026" loading="lazy"><figcaption>Mailing de fin de año: inicio</figcaption></figure>
+   <figure style="--r:1.003"><img src="img/pyxo-mail-2.webp" width="800" height="798" alt="Plantilla de mailing: botón para completar la encuesta, fotos de los momentos destacados del año y pie con redes" loading="lazy"><figcaption>Mailing de fin de año: cierre</figcaption></figure>
+  </div>
+ </div>
+</article>
+
+<article class="proj band" id="municipalidad">
+ <div class="wrap pg">
+  <div class="ptext">
+   <p class="role">Comunicación y creación de contenidos</p>
+   <h3>Municipalidad de Rafaela</h3>
+   <dl class="meta"><div><dt>Fecha</dt><dd>Julio 2025 – febrero 2026</dd></div><div><dt>Lugar</dt><dd>Rafaela</dd></div></dl>
+   <p>Formé parte del área de Comunicación de la Municipalidad de Rafaela, donde planifiqué, produje y gestioné contenidos para las redes sociales institucionales de la Municipalidad y del intendente, en Instagram y TikTok, además de campañas institucionales y medios públicos.</p>
+   <p>Desarrollé guiones, copys, entrevistas y piezas audiovisuales adaptadas a cada plataforma, con diseño gráfico, fotografía, producción y edición. Cubrí eventos, obras, programas y actividades municipales, participé frente a cámara y formé parte de la producción y la conducción del programa televisivo institucional “Rafaela en Movimiento”. También integré el equipo de cobertura oficial de los Juegos JADAR.</p>
+  </div>
+  <div class="media">
+   <img src="img/muni-ig.webp" width="767" height="481" alt="Perfil de Instagram de la Municipalidad de Rafaela" loading="lazy">
+   <div class="mas">
+    <figure><video controls preload="none" playsinline poster="img/muni-unboxing.webp" width="480" height="854" src="video/muni-unboxing.mp4"></video><figcaption>Reel: unboxing</figcaption></figure>
+    <img src="img/muni-jadar1.webp" width="768" height="432" alt="Video de los Juegos JADAR con conducción frente a cámara" loading="lazy">
+    <img src="img/muni-eventos.webp" width="576" height="1024" alt="Cobertura de evento" loading="lazy">
+    <img src="img/muni-paseos.webp" width="432" height="540" alt="Pieza gráfica: Paseos del amor en Rafaela" loading="lazy">
+    <figure><video controls preload="none" playsinline poster="img/muni-comidas.webp" width="480" height="854" src="video/muni-comidas.mp4"></video><figcaption>Reel: comidas típicas</figcaption></figure>
+    <img src="img/muni-jadar2.webp" width="766" height="432" alt="Video: se acercan los Juegos JADAR" loading="lazy">
+    <figure><video controls preload="none" playsinline poster="img/muni-madre.webp" width="576" height="1024" src="video/muni-madre.mp4"></video><figcaption>Reel: frases por el Día de la Madre</figcaption></figure>
+    <img src="img/muni-boleto.webp" width="400" height="531" alt="Pieza gráfica: Boleto Educativo Gratuito Local" loading="lazy">
+   </div>
+  </div>
+ </div>
+ <div class="wrap sub">
+  <h4>Rafaela en Movimiento</h4>
+  <p>Formé parte de la producción y la conducción del programa televisivo institucional de la Municipalidad.</p>
+  <div class="tv">
+   <img src="img/muni-rem-1.webp" width="612" height="354" alt="Valentina en la conducción de Rafaela en Movimiento, junto a un compañero, frente al fondo amarillo del programa" loading="lazy">
+   <img src="img/muni-rem-2.webp" width="582" height="358" alt="Valentina y un compañero en la apertura de Rafaela en Movimiento" loading="lazy">
+   <img src="img/muni-rem-3.webp" width="960" height="540" alt="Valentina presentando una nota sobre la renovación de la avenida Italia en Rafaela en Movimiento" loading="lazy">
+  </div>
+ </div>
+</article>
+
+<article class="proj band" id="glowra">
+ <div class="wrap pg">
+  <div class="ptext">
+   <p class="role">Creación de contenidos e imagen de marca</p>
+   <h3>Estética skin_glowra.raf</h3>
+   <dl class="meta"><div><dt>Cliente</dt><dd>Rocío Brandolin</dd></div><div><dt>Fecha</dt><dd>2024 – actualidad</dd></div><div><dt>Lugar</dt><dd>Rafaela</dd></div><div><dt>Modalidad</dt><dd>Freelance</dd></div></dl>
+   <p>Planifico y produzco contenidos para Instagram que comunican y promocionan los servicios y tratamientos de la estética Glowra: videos, carruseles y piezas gráficas adaptadas a la identidad del emprendimiento. Me encargo de los conceptos creativos, los copys informativos y comerciales, y la grabación, edición y locución de reels.</p>
+   <p>Además, participo como imagen de la marca en distintos contenidos, aportando cercanía y coherencia a la propuesta visual.</p>
+   <figure class="pfoto">
+    <div class="pair">
+     <img src="img/glowra-estrias-1.webp" width="480" height="640" alt="Portada del carrusel: “Quiero tratar mis estrías, pero…”. Camuflaje cero tinta: respondemos esas dudas que aparecen antes de pedir turno" loading="lazy">
+     <img src="img/glowra-estrias-6.webp" width="480" height="640" alt="Cierre del carrusel: ¿Tu “pero…” era otro? ¡Escribime! También hay espacio para tu pregunta" loading="lazy">
+    </div>
+    <figcaption>Partes del carrusel “Quiero tratar mis estrías, pero…”</figcaption>
+   </figure>
+  </div>
+  <div class="media">
+   <img src="img/glowra-ig.webp" width="732" height="384" alt="Perfil de Instagram de skin_glowra.raf" loading="lazy">
+   <div class="vgrid">
+    <figure><video controls preload="none" playsinline poster="img/glowra-video.webp" width="540" height="960" src="video/glowra.mp4"></video><figcaption>Reel como imagen de la marca</figcaption></figure>
+    <figure><video controls preload="none" playsinline poster="img/glowra-tratamiento.webp" width="576" height="1024" src="video/glowra-tratamiento.mp4"></video><figcaption>Reel: vitamina C, dermaplaning y electroporador</figcaption></figure>
+    <figure><video controls preload="none" playsinline poster="img/glowra-senal.webp" width="576" height="1024" src="video/glowra-senal.mp4"></video><figcaption>Reel: “Si necesitabas una señal…”</figcaption></figure>
+   </div>
+   <img src="img/glowra-carrusel.webp" width="740" height="331" alt="Carrusel de Instagram para Glowra" loading="lazy">
+  </div>
+ </div>
+</article>
+
+<article class="proj band" id="byte-500">
+ <div class="wrap pg">
+  <div class="ptext">
+   <p class="role">Líder de creación de contenidos</p>
+   <h3>Byte 500</h3>
+   <dl class="meta"><div><dt>Cliente</dt><dd>Lic. Ramiro Rodríguez</dd></div><div><dt>Fecha</dt><dd>Octubre 2023 – mayo 2024</dd></div><div><dt>Lugar</dt><dd>Rafaela</dd></div></dl>
+   <p>En Byte 500, un equipo de SimRacing dirigido por el Lic. Ramiro Rodríguez, fui la encargada de los contenidos y de la gestión de la cuenta de Instagram. Ajusté piezas gráficas a la identidad visual desarrollada por una diseñadora, edité videos para reels y realicé locuciones con mi voz. Planifiqué y subí publicaciones tanto al feed como a las historias, redacté los copys y propuse estrategias para fortalecer la presencia del proyecto en redes y conectar con la comunidad.</p>
+   <p>Cubrí eventos clave como el debut del equipo en el marco del Turismo Carretera y su participación con stand propio en la Gaming West 2024, donde registré imágenes, generé contenidos en tiempo real y los publiqué durante toda la jornada. Además, fui imagen de campaña para la remera oficial del equipo.</p>
+   <figure class="pfoto"><img src="img/byte-equipo.webp" width="1000" height="750" alt="Valentina con tres integrantes del equipo, todos con la camiseta de Byte 500, en el stand del equipo" loading="lazy"><figcaption>Con el equipo de Byte 500</figcaption></figure>
+  </div>
+  <div class="media">
+   <img src="img/byte-grilla.webp" width="903" height="875" alt="Feed de Instagram de Byte 500 con las publicaciones de resultados de carrera" loading="lazy">
+   <div class="vgrid strip">
+    <img src="img/byte-simulador.webp" width="720" height="960" alt="Stand de Byte 500 con el simulador de carreras" loading="lazy">
+    <img src="img/byte-team.webp" width="720" height="1288" alt="Historia de Instagram: Team Byte500, con los stickers del equipo" loading="lazy">
+    <img src="img/byte-watkins.webp" width="719" height="1280" alt="Historia de Instagram: carrera en Watkins Glen" loading="lazy">
+    <img src="img/byte-fsim.webp" width="332" height="720" alt="Historia de Instagram: calentando motores" loading="lazy">
+   </div>
+  </div>
+ </div>
+</article>
+
+<article class="proj band more" id="ezquerro">
+ <div class="wrap pg">
+  <div>
+   <p class="role">Ayudante de redacción</p>
+   <h3>Lic. Candela Ezquerro</h3>
+   <dl class="meta"><div><dt>Fecha</dt><dd>Julio – agosto 2023</dd></div></dl>
+  </div>
+  <div class="ptext">
+   <p>Colaboré en la planificación y la creación de contenidos digitales para el Instagram de organizaciones sin fines de lucro. Redacté textos y adapté los mensajes a los objetivos comunicacionales de cada organización.</p>
+  </div>
+ </div>
+</article>
+
+<div class="band grp" id="proyectos"><div class="wrap"><h2>Proyectos</h2></div></div>
+
+<article class="proj band" id="cual-pinta">
+ <div class="wrap pg">
+  <div class="ptext">
+   <p class="role">Cocreadora · comunicación, producción audiovisual y contenidos</p>
+   <h3>¿Cuál Pinta?</h3>
+   <dl class="meta"><div><dt>Fecha</dt><dd>Junio 2025 – actualidad</dd></div><div><dt>Lugar</dt><dd>Rafaela</dd></div></dl>
+   <p>Soy cocreadora de ¿Cuál Pinta?, un medio digital juvenil que busca acercar la movida cultural de Rafaela a les jóvenes. Junto a un compañero me encargué de desarrollar la identidad visual, participo en los videos como rostro visible del proyecto y colaboro en la producción, la edición y la posproducción de contenidos audiovisuales.</p>
+   <p>Desarrollo contenidos para redes sociales y el sitio web, cubro eventos, realizo entrevistas y diseño propuestas de comunicación para proyectos culturales y artísticos. Además, diseño piezas gráficas, aporto ideas creativas y disfruto estar frente a cámara con naturalidad, sin vergüenza y con mucho entusiasmo.</p>
+   <p class="xref">¿Cuál Pinta? también es el caso de estudio de mi trabajo final de grado, <a href="#cuando-pinta">Cuando pinta</a>.</p>
+   <p class="links"><a href="https://www.instagram.com/cualpinta_/">Ver Instagram ↗</a></p>
+  </div>
+  <div class="media">
+   <img src="img/cp-ig.webp" width="509" height="263" alt="Perfil de Instagram de ¿Cuál Pinta?" loading="lazy">
+   <img src="img/cp-grilla.webp" width="839" height="548" alt="Selección de publicaciones de ¿Cuál Pinta?" loading="lazy">
+   <div class="just">
+    <figure style="--r:.5625"><video controls preload="none" playsinline poster="img/cp-messi.webp" width="576" height="1024" src="video/cp-messi.mp4"></video><figcaption>Entrevistas en la plaza sobre Messi</figcaption></figure>
+    <figure style="--r:.643"><img src="img/cp-primer-video.webp" width="279" height="434" alt="Portada del reel “¿Qué se hace en Rafaela?” en el perfil de Instagram, con 126 mil reproducciones" loading="lazy"></figure>
+   </div>
+  </div>
+ </div>
+</article>
+
+<article class="tfi band" id="cuando-pinta">
+ <div class="wrap">
+  <div class="pg">
+   <div>
+    <p class="role">Trabajo final integrador de grado</p>
+    <h3 class="big">Cuando pinta</h3>
+    <p class="sub">Diagnóstico y guía de funcionamiento de ¿Cuál Pinta?, un medio hecho por y para jóvenes en Rafaela.</p>
+    <dl class="meta"><div><dt>Carrera</dt><dd>Licenciatura en Medios Audiovisuales y Digitales · UNRaf</dd></div><div><dt>Espacio</dt><dd>Taller de Práctica Pre Profesional</dd></div><div><dt>Modalidad</dt><dd>Planificación e intervención</dd></div><div><dt>Año</dt><dd>2026</dd></div></dl>
+    <p>Estudié <a href="#cual-pinta">¿Cuál Pinta?</a> desde adentro, como una de sus seis integrantes: un medio que nació en 2025 como trabajo práctico y se sostiene con tiempo libre, sin que nadie cobre. Con ese diagnóstico armé Modo Cuál Pinta, una guía de funcionamiento validada con el equipo, y un manual de identidad visual.</p>
+   </div>
+   <figure class="shot">
+    <img src="img/tfi-guia.webp" width="991" height="1400" alt="Modo Cuál Pinta: guía de funcionamiento de una página, en azul y naranja" loading="lazy">
+    <figcaption>Modo Cuál Pinta, la guía de funcionamiento pensada para tenerla a mano en el celular</figcaption>
+   </figure>
+  </div>
+
+  <div class="blk">
+   <p class="lbl">La pregunta</p>
+   <p class="q">¿Cómo sostener y organizar el medio para que su funcionamiento no dependa tanto de la inmediatez, de la voluntad individual y del tiempo libre de quienes lo integramos?</p>
+   <p class="how">Para responderla hice un focus group con el equipo, relevé las métricas de 30 publicaciones, comparé cuentas de Rafaela, entrevisté a integrantes de otros medios autogestionados y armé un FODA.</p>
+  </div>
+
+  <div class="blk">
+   <h4>Lo que aporté</h4>
+   <div class="dim">
+    <div>
+     <h5>La dimensión que faltaba</h5>
+     <p>Para pensar la sostenibilidad partí de la tipología de Sánchez-García et al. (2026), que mira el modelo de negocio, la confianza de la audiencia y la responsabilidad social. Esas tres dimensiones dicen qué tiene que conseguir un medio, pero no quién hace el trabajo ni cómo se reparte. Propuse sumar la organización del trabajo como una dimensión propia.</p>
+     <p>En un medio autogestionado, sostenido con tiempo libre, es la que decide si todo lo demás llega a existir: si todos pueden hacer todo, nadie está obligado a nada y la continuidad depende de quién tenga tiempo esa semana.</p>
+    </div>
+    <ul class="dims" aria-label="Dimensiones de la sostenibilidad">
+     <li>Modelo de negocio</li>
+     <li>Confianza de la audiencia</li>
+     <li>Responsabilidad social</li>
+     <li class="new">Organización del trabajo<small>La dimensión que propongo sumar</small></li>
+    </ul>
+   </div>
+   <div class="ideas">
+    <div><h5>“Cuando pinta”</h5><p>Los contenidos se hacen cuando surge una idea o una oportunidad, no a partir de una planificación, y de ahí el título. Es el problema del medio, pero también algo que le sale bien: una guía que borrara lo espontáneo le haría perder parte de lo que lo hace reconocible.</p></div>
+    <div><h5>La vidriera</h5><p>Una retribución indirecta que la tipología no contempla: el medio les consiguió trabajo a varios integrantes, a mí incluida. Lo que se gana queda en cada persona y no en el proyecto, y llega más a quienes aparecen en cámara.</p></div>
+    <div><h5>Mostrar que sí hay</h5><p>¿Cuál Pinta? nació de que “no hay cosas para hacer” y se dedica a demostrar lo contrario. En una ciudad intermedia, contar qué pasa se vuelve un servicio, sobre todo para quienes llegan a estudiar: enterarse es una forma de empezar a pertenecer.</p></div>
+    <div><h5>Una autoridad que se produce cada vez</h5><p>Leí la pérdida de autoridad de los medios tradicionales que describe Aruguete (2022) como un traslado: ya no la garantiza un nombre y hay que construirla en cada publicación. Por eso cada pausa obliga a empezar de nuevo.</p></div>
+   </div>
+  </div>
+
+  <div class="blk">
+   <h4>Manual de identidad visual</h4>
+   <div class="manual">
+    <img src="img/tfi-logo.webp" width="1400" height="788" alt="Página del manual: isologo hecho a mano" loading="lazy">
+    <img src="img/tfi-colores.webp" width="1400" height="788" alt="Página del manual: Naranja Pinta y Azul Rafaela" loading="lazy">
+    <img src="img/tfi-agenda.webp" width="1400" height="788" alt="Página del manual: plantilla del carrusel de agenda" loading="lazy">
+    <img src="img/tfi-fondo.webp" width="1400" height="788" alt="Página del manual: fondo intervenido, sujeto en color" loading="lazy">
+    <img src="img/tfi-calendario.webp" width="1400" height="788" alt="Página del manual: la agenda en calendario" loading="lazy">
+    <img src="img/tfi-produ.webp" width="1400" height="788" alt="Página del manual: opciones de logo para Pinta Produ" loading="lazy">
+   </div>
+   <p>Ordena la identidad que el medio ya tenía (isologo a mano, naranja y azul, Poppins) y suma plantillas para la agenda, los reels, las historias y el calendario.</p>
+  </div>
+ </div>
+</article>
+
+<article class="proj band" id="memorias">
+ <div class="wrap pg">
+  <div class="ptext">
+   <p class="role">Producción transmedia y comunicación digital</p>
+   <h3>Memoria[s] en movimiento</h3>
+   <dl class="meta"><div><dt>Fecha</dt><dd>2026</dd></div><div><dt>Marco</dt><dd>Proyecto de Articulación Territorial · UNRaf</dd></div></dl>
+   <p>Memoria[s] en movimiento fue un proyecto transmedia de articulación territorial desarrollado junto a organizaciones, instituciones y actores de la comunidad de Rafaela, en el marco de los 50 años del último golpe de Estado cívico-militar en Argentina. La propuesta buscó contribuir a la construcción colectiva de la memoria local y a la promoción de los derechos humanos mediante narrativas contemporáneas y formatos participativos que acercaran estas historias a nuevos públicos.</p>
+   <p>Participé en la investigación, planificación y desarrollo de la experiencia transmedia, que incluyó la producción de un cortometraje, una serie de podcasts y un recorrido interactivo digital. Como parte del grupo líder del proyecto, trabajé en la producción y la edición audiovisual y sonora del cortometraje y de la serie de podcasts, y en el desarrollo de experiencias digitales y recursos interactivos con fines educativos y comunitarios.</p>
+   <p>El proyecto integró herramientas narrativas, audiovisuales y digitales con una perspectiva pedagógica, tecnológica y comunitaria, promoviendo el ejercicio de la memoria y el fortalecimiento del compromiso democrático.</p>
+   <p class="links"><a href="https://youtu.be/Cqs7uegdFn4">Ver el cortometraje ↗</a><a href="https://youtu.be/mvbQ1mHy5_s">Escuchar podcast 1 ↗</a><a href="https://youtu.be/FaNQMwNo5OY">Escuchar podcast 2 ↗</a><a href="https://bbcanalisisdecaso.my.canva.site/memorias-en-movimiento">Ver la página web ↗</a><a href="https://www.instagram.com/memoria_s_enmovimiento/">Ver Instagram ↗</a></p>
+  </div>
+  <div class="media">
+   <img src="img/memoria-piezas.webp" width="1400" height="602" alt="Las tres piezas del proyecto: cortometraje Reinaldo Hattemer, podcasts y recorrido interactivo" loading="lazy">
+   <div class="mas" style="--c:2">
+    <img src="img/memoria-logo.webp" width="538" height="326" alt="Logotipo de Memoria[s] en movimiento" loading="lazy">
+    <img src="img/memoria-ig.webp" width="603" height="1155" alt="Perfil de Instagram del proyecto" loading="lazy">
+   </div>
+  </div>
+ </div>
+</article>
+
+<article class="proj band" id="ella-y-yo">
+ <div class="wrap pg">
+  <div class="ptext">
+   <p class="role">Guionista, preproducción y edición</p>
+   <h3>Cortometraje Ella y yo</h3>
+   <dl class="meta"><div><dt>Materia</dt><dd>Realización Audiovisual</dd></div><div><dt>Fecha</dt><dd>2024</dd></div><div><dt>Equipo</dt><dd>Grupo de tres</dd></div></dl>
+   <p>Ella y yo es un cortometraje realizado en el marco de la materia Realización Audiovisual, desarrollado en grupo junto a dos compañeras. Participé activamente en todas las etapas del proyecto: desde la conceptualización de la idea y el desarrollo del guion, hasta la preproducción, donde colaboré en la planificación de rodaje, el armado de planillas técnicas y el diseño estético de la pieza.</p>
+   <p>Durante la posproducción, estuve a cargo del proceso de edición, trabajando sobre el montaje, el ritmo narrativo y la construcción sonora final del corto.</p>
+   <p class="links"><a href="https://youtu.be/bMQ6M1ElU5A">Ver el cortometraje ↗</a></p>
+  </div>
+  <div class="media">
+   <a href="https://youtu.be/bMQ6M1ElU5A" aria-label="Ver el cortometraje Ella y yo en YouTube"><img src="img/ellayyo.webp" width="1149" height="652" alt="Placa de título del cortometraje Ella y yo" loading="lazy"></a>
+  </div>
+ </div>
+</article>
+
+<article class="proj band" id="tiempo-fuera">
+ <div class="wrap pg">
+  <div class="ptext">
+   <p class="role">Guion, sonido y posproducción</p>
+   <h3>Cortometraje Tiempo fuera</h3>
+   <dl class="meta"><div><dt>Materia</dt><dd>Taller de Posproducción Digital</dd></div><div><dt>Fecha</dt><dd>2024</dd></div><div><dt>Lugar</dt><dd>UNRaf – MAD</dd></div><div><dt>Equipo</dt><dd>Nueve personas</dd></div><div><dt>Duración</dt><dd>5:34</dd></div></dl>
+   <p>Tiempo fuera es un cortometraje realizado en el marco del Taller de Posproducción Digital, a partir de un guion que escribí en grupo durante la cursada de Taller de Guion 1. El proyecto fue desarrollado por un equipo de nueve personas y atravesó todas las etapas: preproducción, rodaje y edición.</p>
+   <p>Durante la grabación me desempeñé como asistente de sonido, sosteniendo el micrófono y monitoreando el audio en toma. Además, integré el equipo de edición junto a un compañero, trabajando en el montaje, la construcción del ritmo narrativo y la sonorización final de la pieza.</p>
+   <p class="links"><a href="https://youtu.be/pg5j77oa9yA">Ver el cortometraje ↗</a></p>
+  </div>
+  <div class="media">
+   <a class="tcard" href="https://youtu.be/pg5j77oa9yA" aria-label="Ver el cortometraje Tiempo fuera en YouTube"><img src="img/tiempo-fuera.webp" width="836" height="460" alt="Placa de título del cortometraje Tiempo fuera" loading="lazy"><span class="play">Ver en YouTube ↗</span></a>
+  </div>
+ </div>
+</article>
+</main>
+
+<section class="about band" id="sobre-mi" aria-labelledby="t-sobre">
+ <div class="wrap ag">
+  <div>
+   <h2 id="t-sobre">Sobre mí</h2>
+   <p class="first">Soy Licenciada en Medios Audiovisuales y Digitales por la Universidad Nacional de Rafaela, con experiencia en comunicación institucional, empresarial y cultural.</p>
+   <p>A lo largo de mi formación participé en diversos proyectos vinculados a la creación de contenido, el manejo de redes sociales y la producción transmedia, tanto dentro como fuera del ámbito académico.</p>
+   <p>Me interesa especialmente la posproducción audiovisual, la gestión de redes y todo lo relacionado con comunicar de manera creativa, cuidada y con sentido. Tengo experiencia en redacción, edición, planificación de contenidos, diseño gráfico y audiovisual, y me adapto fácilmente a los requerimientos de cada proyecto.</p>
+   <p>Habito dos roles dentro del mismo oficio: detrás y delante de cámara. En este portfolio vas a encontrar, principalmente, el trabajo que hago del otro lado del lente.</p>
+  </div>
+  <div>
+   <h3>Formación</h3>
+   <ul>
+    <li><b>Licenciatura en Medios Audiovisuales y Digitales</b><span>Universidad Nacional de Rafaela · 2022 – 2026 · Promedio final 9,39</span></li>
+    <li><b>Técnica en Medios Audiovisuales y Digitales</b><span>Universidad Nacional de Rafaela · 2022 – 2024 · Título intermedio · Promedio 9,45</span></li>
+    <li><b>Taller “Usos estratégicos del color”</b><span>Universidad Nacional de Rafaela · 2021</span></li>
+    <li><b>Bachiller en Economía y Administración</b><span>E.E.S.O. N.º 302 “Aarón Castellanos” · 2017 – 2021</span></li>
+   </ul>
+   <h3>Herramientas</h3>
+   <ul class="tools"><li>Adobe Illustrator</li><li>Adobe Photoshop</li><li>Adobe Premiere</li><li>Audacity</li><li>Canva</li><li>CapCut</li><li>Flourish</li><li>Wix</li><li>Google Workspace</li><li>Perfit</li></ul>
+   <h3>Idiomas</h3>
+   <ul><li><b>Inglés</b><span>Intermedio-avanzado (B2)</span></li></ul>
+  </div>
+ </div>
+</section>
+
+<section class="contact band" id="contacto" aria-labelledby="t-cont">
+ <div class="wrap">
+  <h2 id="t-cont">Contacto</h2>
+  <a class="mail" href="mailto:valentinamariabruno@outlook.com">valentinamariabruno@outlook.com</a>
+  <div class="crow">
+   <button id="copiar" type="button">Copiar mail</button>
+   <div><small>Teléfono</small><a href="tel:+543492673372">+54 3492-673372</a></div>
+   <div><small>Instagram</small><a href="https://www.instagram.com/valu_bruno/">@valu_bruno</a></div>
+   <div><small>LinkedIn</small><a href="https://www.linkedin.com/in/valentina-mar%C3%ADa-bruno-47967931b/">Valentina María Bruno</a></div>
+   <div><small>Currículum</small><a href="https://drive.google.com/file/d/1d0Ie-C8zAsd99Z2ScQodMIvwBl0fZgK-/view?usp=drivesdk" target="_blank" rel="noopener">Descargar CV (PDF)</a></div>
+  </div>
+  <footer><span>Valentina María Bruno</span><span>Clucellas – Rafaela, Santa Fe, Argentina</span></footer>
+ </div>
+</section>
+
+<script>
+{
+ const b=document.getElementById('copiar');
+ let t;
+ b.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText('valentinamariabruno@outlook.com');b.textContent='Mail copiado'}
+  catch(e){b.textContent='Copialo de arriba'}
+  clearTimeout(t);t=setTimeout(()=>{b.textContent='Copiar mail'},2200);
+ });
+}
+</script>
+</body>
+</html>
